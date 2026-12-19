@@ -17,6 +17,79 @@ I build reliable, testable Python and AI systems with a focus on **RAG & agent w
 
 ---
 
+### Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏆 [Ericsson-Challenge](https://github.com/VenkataVishnuVardhanReddy/Ericsson-Challenge)
+<sub>1st Place Hackathon - Data Storage Optimization</sub>
+
+> **98.3% storage reduction** (`1.45 GB -> 24.9 MB`), **100% rebuild match**
+
+`Python` `Compression & Deduplication`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ [sovereign-shield](https://github.com/VenkataVishnuVardhanReddy/sovereign-shield)
+<sub>AI Security & GDPR / EU AI Act Gateway</sub>
+
+> **<1ms** payload inspection, prompt-injection defense, Swedish PII redaction, cryptographic audit logs
+
+`Python` `Async FastAPI` `Docker` `PostgreSQL` `spaCy NER` `Prometheus`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [agentic-research-assistant](https://github.com/VenkataVishnuVardhanReddy/agentic-research-assistant)
+<sub>Cyclic Agentic RAG & Verification</sub>
+
+> Query rewriting + automated LLM-as-judge grading (up to **3 bounded retry loops**)
+
+`Python` `LangGraph` `LangChain` `ChromaDB` `Llama-3` `FastAPI`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 [thesis_vulnerability_analysis](https://github.com/VenkataVishnuVardhanReddy/thesis_vulnerability_analysis)
+<sub>Master's Thesis (RISE Research Institutes of Sweden)</sub>
+
+> **2,994** automated evaluation runs across **256** repositories, **0% data loss**
+
+`Python` `Pydantic` `Automated Benchmarking`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ [Energy-Demand-and-Price-Prediction](https://github.com/VenkataVishnuVardhanReddy/Energy-Demand-and-Price-Prediction)
+<sub>Nordic Power & Price Time-Series Forecasting</sub>
+
+> Dynamic Pricing **R² = 0.8865, MAE = 0.0330 NOK/kWh**; Power Demand **R² = 0.7985**
+
+`Python` `PyTorch (LSTM)` `Scikit-Learn` `Pandas` `NumPy`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔒 [NIS2-CyberShield](https://github.com/VenkataVishnuVardhanReddy/NIS2-CyberShield)
+<sub>EU NIS2 Compliance & Risk Scanner</sub>
+
+> Automated compliance scanning & remediation workflow
+
+`Python` `FastAPI` `Docker` `Risk Scoring`
+
+</td>
+</tr>
+</table>
+
+---
+
 ### Core Technical Stack
 
 **Languages & APIs**<br/>
